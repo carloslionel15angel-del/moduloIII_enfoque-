@@ -1,0 +1,13 @@
+{% extends 'actividades/base.html' %}
+
+{% block title %}Agregar Actividad{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Agregar nueva actividad</h1>
+<form method="post" class="card p-4 shadow-sm">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a href="{% url 'lista_actividades' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

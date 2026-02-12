@@ -1,0 +1,9 @@
+<h1>Confirmar Eliminación</h1>
+
+<p>¿Estás seguro que deseas eliminar la actividad: <strong>{{ actividad.titulo }}</strong>?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" style="color: white; background-color: red;">Sí, Eliminar</button>
+    <a href="{% url 'lista_actividades' %}" style="margin-left: 10px;">Cancelar</a>
+</form>
